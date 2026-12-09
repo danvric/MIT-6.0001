@@ -15,7 +15,7 @@ My solutions and learning notes for MIT OpenCourseWare 6.0001.
 
 - [x] [Problem Set 0](./ps0)
 - [x] [Problem Set 1](./ps1)
-- [ ] Problem Set 2
+- [x] [Problem Set 2](./ps2)
 - [ ] Problem Set 3
 - [ ] Problem Set 4
 - [ ] Problem Set 5
